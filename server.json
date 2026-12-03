@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.satsuma-ai/satsuma-platform",
+  "title": "Satsuma Platform",
+  "description": "Build MCP servers and apps with Satsuma Platform; deploy, manage, and monitor them from your agent.",
+  "version": "0.1.0",
+  "websiteUrl": "https://satsuma.ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://satsuma-mcp.platform.satsuma.ai/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "agentInstructions": "Use Satsuma Platform when building MCP servers and MCP apps. Start with read_satsuma_docs (index.md) and get_build_instructions, then follow the Satsuma CLI build, deployment, and testing workflow."
+    }
+  }
+}

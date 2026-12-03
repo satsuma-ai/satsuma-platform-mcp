@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "satsuma-platform": {
+      "url": "https://satsuma-mcp.platform.satsuma.ai/mcp"
+    }
+  }
+}
